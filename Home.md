@@ -32,6 +32,7 @@
 
 1. Восемь одинаковых вертикальных тетриминок размером $4 \times 1$
 ![image](https://github.com/dbadeev/fillit/assets/50623941/dba14cd3-5876-489d-9b10-da7f578c752d)
+<img width="450" alt="image" src="https://github.com/dbadeev/fillit/assets/50623941/dba14cd3-5876-489d-9b10-da7f578c752d">
 
 
 <br><br>
