@@ -54,7 +54,7 @@
 
 
 ---
-## Полезные ссылки:
+## Полезные ссылки
 1. [Dancing Links Donald E. Knuth, Stanford University](https://arxiv.org/pdf/cs/0011047.pdf)
 2. [Stanford Lecture: Don Knuth—"Dancing Links" (2018)](https://www.youtube.com/watch?v=_cR9zDlvP88)
 
