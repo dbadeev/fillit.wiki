@@ -31,22 +31,23 @@
 Ниже представлены примеры входных файлов с различными наборами тетриминок и результаты работы программы _fillit_:
 
 1. Восемь одинаковых вертикальных тетриминок размером $4 \times 1$
-<img width="462" alt="image" src="https://github.com/dbadeev/fillit/assets/50623941/c776e914-7c3b-490e-8c2c-eede774ead97">
+![image](https://github.com/dbadeev/fillit/assets/50623941/dba14cd3-5876-489d-9b10-da7f578c752d)
+
 
 <br><br>
 
 2. Четыре одинаковых "квадратных" тетриминки, размером $2 \times 2$
-<img width="406" alt="image" src="https://github.com/dbadeev/fillit/assets/50623941/7eaaebe4-911f-4c28-803c-23c6179ffa7c">
+![image](https://github.com/dbadeev/fillit/assets/50623941/7df0a10c-be1a-4d44-95db-91453779d7b3)
 
 <br><br>
 
 3. Четыре тетриминки различной конфигурации
-<img width="415" alt="image" src="https://github.com/dbadeev/fillit/assets/50623941/6d1d1ec7-b607-44d6-9718-d12ae5805bfe">
+![image](https://github.com/dbadeev/fillit/assets/50623941/bf60e17e-0cf5-45f8-a3ca-f907a083fa36)
 
 <br><br>
 
 4. Еще один пример из четырех тетриминок различной конфигурации
-<img width="423" alt="image" src="https://github.com/dbadeev/fillit/assets/50623941/6d19c6c1-1d49-48b4-947a-c6510087bdb6">
+![image](https://github.com/dbadeev/fillit/assets/50623941/6b005757-b214-405c-bf69-e2a0ec5c7dda)
 
 
 
