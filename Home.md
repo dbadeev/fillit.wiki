@@ -37,7 +37,6 @@
 <br><br>
 
 2. Четыре одинаковых "квадратных" тетриминки, размером $2 \times 2$
-![image](https://github.com/dbadeev/fillit/assets/50623941/7df0a10c-be1a-4d44-95db-91453779d7b3)
 <img width="450" alt="image" src="https://github.com/dbadeev/fillit/assets/50623941/7df0a10c-be1a-4d44-95db-91453779d7b3">
 <br><br>
 
