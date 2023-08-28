@@ -33,17 +33,16 @@
 1. Восемь одинаковых вертикальных тетриминок размером $4 \times 1$
 <img width="450" alt="image" src="https://github.com/dbadeev/fillit/assets/50623941/dba14cd3-5876-489d-9b10-da7f578c752d">
 
-
-<br><br>
+<br>
 
 2. Четыре одинаковых "квадратных" тетриминки, размером $2 \times 2$
 <img width="450" alt="image" src="https://github.com/dbadeev/fillit/assets/50623941/7df0a10c-be1a-4d44-95db-91453779d7b3">
-<br><br>
+<br>
 
 3. Четыре тетриминки различной конфигурации
 <img width="450" alt="image" src="https://github.com/dbadeev/fillit/assets/50623941/bf60e17e-0cf5-45f8-a3ca-f907a083fa36">
 
-<br><br>
+<br>
 
 4. Еще один пример из четырех тетриминок различной конфигурации
 <img width="450" alt="image" src="https://github.com/dbadeev/fillit/assets/50623941/6b005757-b214-405c-bf69-e2a0ec5c7dda">
